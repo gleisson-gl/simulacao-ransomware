@@ -68,3 +68,46 @@ De maneira geral, um Keylogger monitora entradas do teclado e registra as inform
 Neste trabalho, o Keylogger foi abordado por meio de estudo teórico, sem implementação ou captura real de entradas do teclado.
 
 O objetivo foi compreender seu funcionamento geral, seus riscos e as principais medidas de prevenção.
+
+## 9. Reflexão sobre defesa e prevenção
+
+### Como essas ameaças podem chegar a um sistema?
+Malwares podem utilizar vulnerabilidades em softwares desatualizados, arquivos maliciosos, downloads de fontes não confiáveis e técnicas de engenharia social, como phishing.
+
+Falhas humanas, como abrir anexos suspeitos ou compartilhar credenciais, também podem facilitar incidentes de segurança.
+
+### Medidas de proteção
+
+**1. Antivírus e ferramentas de detecção**
+- Utilizar soluções de segurança atualizadas.
+- Realizar verificações periódicas.
+- Investigar alertas e comportamentos suspeitos.
+
+**2. Firewall**
+- Controlar conexões de entrada e saída.
+- Bloquear comunicações não autorizadas.
+- Revisar regras de rede periodicamente.
+
+**3. Sandboxing**
+- Executar arquivos suspeitos em ambientes isolados.
+- Evitar utilizar dados pessoais em testes.
+- Impedir que experimentos afetem o sistema principal.
+
+**4. Conscientização do usuário**
+- Identificar mensagens de phishing.
+- Evitar downloads desconhecidos.
+- Não compartilhar senhas.
+- Utilizar autenticação multifator.
+
+**5. Backups**
+- Manter cópias de segurança atualizadas.
+- Armazenar backups em locais separados.
+- Testar periodicamente a recuperação dos arquivos.
+
+### Conclusão
+
+A realização deste projeto demonstrou como a criptografia pode ser utilizada em uma simulação de ransomware e como arquivos podem ser recuperados com a chave correta.
+
+O estudo teórico sobre Keylogger permitiu compreender os riscos relacionados à captura não autorizada de informações digitadas.
+
+Concluo que a segurança digital depende tanto de ferramentas técnicas quanto de boas práticas dos usuários. Prevenção, monitoramento, atualizações e backups são fundamentais para reduzir os riscos.
