@@ -111,3 +111,22 @@ A realização deste projeto demonstrou como a criptografia pode ser utilizada e
 O estudo teórico sobre Keylogger permitiu compreender os riscos relacionados à captura não autorizada de informações digitadas.
 
 Concluo que a segurança digital depende tanto de ferramentas técnicas quanto de boas práticas dos usuários. Prevenção, monitoramento, atualizações e backups são fundamentais para reduzir os riscos.
+
+## 10. Evidências do projeto
+
+As imagens abaixo registram as etapas realizadas durante a simulação:
+
+### 1. Criptografia dos arquivos
+![Criptografia](images/01-criptografia.jpg)
+
+### 2. Descriptografia dos arquivos
+![Descriptografia](images/02-descriptografia.jpg)
+
+### 3. Validação da recuperação
+![Validação](images/03-validacao.jpg)
+
+### 4. Repositório no GitHub
+![GitHub](images/04-github.jpg)
+
+### 5. Detalhes do repositório
+![GitHub detalhes](images/05-github-detalhes.jpg)
