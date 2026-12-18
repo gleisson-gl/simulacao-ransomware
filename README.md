@@ -41,3 +41,30 @@ Os arquivos originais foram preservados durante os testes.
 - Manipulação de arquivos com Python.
 - Organização de evidências técnicas.
 - Comparação e validação de arquivos recuperados.
+
+## 8. Estudo teórico: Keylogger
+
+### O que é?
+Keylogger é um tipo de ferramenta capaz de registrar entradas realizadas pelo teclado. Pode ser utilizado de forma legítima em contextos autorizados de monitoramento, mas também pode ser empregado por criminosos para capturar informações digitadas sem consentimento.
+
+### Como funciona?
+De maneira geral, um Keylogger monitora entradas do teclado e registra as informações capturadas. Dependendo de sua implementação, os dados podem ser armazenados localmente ou enviados para outro sistema.
+
+### Principais riscos
+- Captura de senhas e credenciais.
+- Exposição de informações pessoais.
+- Comprometimento de contas.
+- Roubo de dados confidenciais.
+
+### Medidas de prevenção
+- Utilizar antivírus e ferramentas de segurança atualizadas.
+- Manter o sistema operacional atualizado.
+- Evitar instalar programas de fontes desconhecidas.
+- Não abrir anexos ou links suspeitos.
+- Utilizar autenticação multifator.
+- Verificar permissões e comportamentos suspeitos de aplicativos.
+
+### Relação com o projeto
+Neste trabalho, o Keylogger foi abordado por meio de estudo teórico, sem implementação ou captura real de entradas do teclado.
+
+O objetivo foi compreender seu funcionamento geral, seus riscos e as principais medidas de prevenção.
