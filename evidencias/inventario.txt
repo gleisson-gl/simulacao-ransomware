@@ -1,0 +1,16 @@
+./arquivos_teste/anotacoes.txt
+./arquivos_teste/documento.txt
+./arquivos_teste/relatorio.txt
+./chave.key
+./evidencias/arquivos_criptografados/anotacoes.txt.encrypted
+./evidencias/arquivos_criptografados/documento.txt.encrypted
+./evidencias/arquivos_criptografados/relatorio.txt.encrypted
+./evidencias/arquivos_recuperados/anotacoes.txt
+./evidencias/arquivos_recuperados/documento.txt
+./evidencias/arquivos_recuperados/relatorio.txt
+./evidencias/inventario.txt
+./mensagem_resgate.txt
+./scripts/criar_arquivos.py
+./scripts/demo_criptografia.py
+./scripts/demo_descriptografia.py
+./scripts/gerar_chave.py
